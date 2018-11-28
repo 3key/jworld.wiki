@@ -1,5 +1,5 @@
 JWorld  makes it easy to create camera animations in the browser without any plugins. 
-It is a fast and lightweight 3D-sprite engine based on HTML5 and CSS-3D transforms
+It is a fast and lightweight 3D-sprite engine based on HTML5 and CSS-3D transforms. 
 Set camera position and rotation, move and rotate about local axis, and set the field of view
 Html elements can be positioned, rotated, and scaled in 3d
 
@@ -185,11 +185,11 @@ Supported Browser's
 Known Problems
 
 * Dont use matrixTransition, instead animate every property "by hand" in a frame handler loop.
-  Animation with matrixTransition uses css transitions for animation wich is different in Webkit Mozilla and IE
-  In Mozilla matrixTransition on views looks strange but on sprites it should be fine
-  In IE-10 matrixTransition have no effect on views and looks strange on sprites
+  Animation with matrixTransition uses css transitions for animation wich is different in Webkit Mozilla and IE. 
+  In Mozilla matrixTransition on views looks strange but on sprites it should be fine. 
+  In IE-10 matrixTransition have no effect on views and looks strange on sprites .
   At least the end frame is the same in all browsers
-* Problems with z-sorting in IE-10
+* Problems with z-sorting in IE-10. 
   In IE sorting is done by jworld with the center of the sprite wich is not very accurate	
 * Problems with near clipping/culling of large sprites in Mozilla
 * Since IE don't support full css3d transforms, rendering in IE-10 is very slow compared to Webkit/Mozilla
