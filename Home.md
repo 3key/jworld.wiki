@@ -102,46 +102,46 @@ Examples for jworld.js
 	
 // Get properties:
 
-value = $(elements).world( "x" ); // get x position of first Element
+`value = $(elements).world( "x" ); // get x position of first Element`
 
-value = $(elements).world( "rotateX" ); // get x rotation in degree of first Element
+`value = $(elements).world( "rotateX" ); // get x rotation in degree of first Element`
 
-value = $(elements).world( "scaleZ" ); // get z scale of first Element (0-1)
+`value = $(elements).world( "scaleZ" ); // get z scale of first Element (0-1)`
 
-properties = $(elements).world( "get", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:0,scaleY:0,scaleZ:0} ) 
+`properties = $(elements).world( "get", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:0,scaleY:0,scaleZ:0} ) `
 
 // get properties of first Element
 
-$(elements).world( "move", {x:0,y:0,z:1}, 25 ); // move on axis
+`$(elements).world( "move", {x:0,y:0,z:1}, 25 ); // move on axis`
 
-$(elements).world( "moveX", 3 ); // move on local x axis
+`$(elements).world( "moveX", 3 ); // move on local x axis`
 
-$(elements).world( "moveY", 5 ); // move on local y axis
+`$(elements).world( "moveY", 5 ); // move on local y axis`
 
-$(elements).world( "moveZ", 7 ); // move on local z axis
+`$(elements).world( "moveZ", 7 ); // move on local z axis`
 	
 
-$(elements).world( "rotate", {x:0,y:1,z:0}, 90 );  // rotate on axis
+`$(elements).world( "rotate", {x:0,y:1,z:0}, 90 );  // rotate on axis`
 
-$(elements).world( "localRotateX", 90 ); // rotate on local x axis
+`$(elements).world( "localRotateX", 90 ); // rotate on local x axis`
 
-$(elements).world( "localRotateY", 30 ); // rotate on local y axis
+`$(elements).world( "localRotateY", 30 ); // rotate on local y axis`
 
-$(elements).world( "localRotateZ", 45 ); // rotate on local z axis
+`$(elements).world( "localRotateZ", 45 ); // rotate on local z axis`
 	
 // special methods
 
-$(elements).world("update"); // Redraw
+`$(elements).world("update"); // Redraw`
 
-$(elements).world("updateSize"); // Update after size changed
+`$(elements).world("updateSize"); // Update after size changed`
 
-$(elements).world("reset"); // Reset transform
+`$(elements).world("reset"); // Reset transform`
 
-$(elements).world("doubleSided", false); // hide backfacing sprites
+`$(elements).world("doubleSided", false); // hide backfacing sprites`
 
-$(elements).world("matrixTransition", "1s ease-in"); // set css transitions
+`$(elements).world("matrixTransition", "1s ease-in"); // set css transitions`
 
-$(elements).world("css", "transition", "opacity 2s ease-in"); // set css property with prefixed name
+`$(elements).world("css", "transition", "opacity 2s ease-in"); // set css property with prefixed name`
 
 
 Supported Browser's
