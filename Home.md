@@ -106,7 +106,7 @@ Examples for jworld.js
 `$(elements).world( "scaleX", val); // set x scale on all elements (0-1)`
 
 	
-// Get properties:
+// Get properties of first element:
 
 `value = $(elements).world( "x" ); // get x position of first Element`
 
@@ -115,8 +115,7 @@ Examples for jworld.js
 `value = $(elements).world( "scaleZ" ); // get z scale of first Element (0-1)`
 
 `properties = $(elements).world( "get", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:0,scaleY:0,scaleZ:0} ) `
-
-// get properties of first Element
+// Set properties:
 
 `$(elements).world( "move", {x:0,y:0,z:1}, 25 ); // move on axis`
 
@@ -125,7 +124,6 @@ Examples for jworld.js
 `$(elements).world( "moveY", 5 ); // move on local y axis`
 
 `$(elements).world( "moveZ", 7 ); // move on local z axis`
-	
 
 `$(elements).world( "rotate", {x:0,y:1,z:0}, 90 );  // rotate on axis`
 
