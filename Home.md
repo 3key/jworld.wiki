@@ -74,25 +74,44 @@ Examples for jworld.js
 
 `var cams = $(".camera").world();`
 
+
 // or with setup variables
 
 `var cams = $(".camera").world( {width:320, height:240, fov:70, x:0,y:0,z:-250, rotateX:25} );`
+
+
 
 // change camera/view properties
 
 `$(".camera").world( { width:1920, height:1080, fov:57, z:-750, rotateX:12.5 } );`
 
-// create sprites in camera
+
+// add one sprite to a view
+
+`cams.world ( "add", $(".sprite") );`
+
+
+// add a list of sprites to a view
 
 `cams.world ( "addElements", $(".sprite") );`
+
+
+
+// remove a list of sprites from a view
+
+`cams.world ( "removeElements", $(".sprite") );`
+
+
 
 // Get transform 
 
 `var position = $(".sprite1").world( "get", {x:0,y:0,z:0} );`
 
+
 // transform sprites
 
 `$(".sprite1").world( "set", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:1,scaleY:1,scaleZ:1 } );`
+
 
 		
 // Modify transform of sprites or the view:
@@ -105,6 +124,7 @@ Examples for jworld.js
 
 `$(elements).world( "scaleX", val); // set x scale on all elements (0-1)`
 
+
 	
 // Get properties of first element:
 
@@ -115,6 +135,8 @@ Examples for jworld.js
 `value = $(elements).world( "scaleZ" ); // get z scale of first Element (0-1)`
 
 `properties = $(elements).world( "get", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:0,scaleY:0,scaleZ:0} ) `
+
+
 // Set properties:
 
 `$(elements).world( "move", {x:0,y:0,z:1}, 25 ); // move on axis`
@@ -133,6 +155,8 @@ Examples for jworld.js
 
 `$(elements).world( "localRotateZ", 45 ); // rotate on local z axis`
 	
+
+
 // special methods
 
 `$(elements).world("update"); // Redraw`
@@ -166,6 +190,6 @@ Known Problems
   In IE-10 matrixTransition have no effect on views and looks strange on sprites
   At least the end frame is the same in all browsers
 * Problems with z-sorting in IE-10
-* In IE sorting is done by jworld with the center of the sprite wich is not very accurate	
+  In IE sorting is done by jworld with the center of the sprite wich is not very accurate	
 * Problems with near clipping/culling of large sprites in Mozilla
 * Since IE don't support full css3d transforms, rendering in IE-10 is very slow compared to Webkit/Mozilla
