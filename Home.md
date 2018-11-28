@@ -1,5 +1,3 @@
-Welcome to the jworld wiki!
-
 JWorld  makes it easy to create camera animations in the browser without any plugins. 
 It is a fast and lightweight 3D-sprite engine based on HTML5 and CSS-3D transforms
 Set camera position and rotation, move and rotate about local axis, and set the field of view
@@ -30,82 +28,83 @@ Modes for world function
 
 Property Table for world function (get/set)
 
-* Num x               | Object Position X
-* Num y               | Object Position Y
-* Num z               | Object Position Z
-* Func moveX           | Move Object on local X axis
-* Func moveY           | Move Object on local Y axis
-* Func moveZ           | Move Object on local Z axis
-* Func offsetX         | Move Object by X offset
-* Func offsetY         | Move Object by Y offset
-* Func offsetZ         | Move Object by Z offset
-* Func rotateX         | Object Rotation X
-* Func rotateY         | Object Rotation Y
-* Func rotateZ         | Object Rotation Z
-* Func offsetRotateX   | Rotate Object by X offset
-* Func offsetRotateY   | Rotate Object by Y offset
-* Func offsetRotateZ   | Rotate Object by Z offset
-* Func localRotateX    | Rotate Object on local X axis
-* Func localRotateY    | Rotate Object on local Y axis
-* Func localRotateZ    | Rotate Object on local Z axis
-* Num  scaleX          | Object Scale X
-* Num  scaleY          | Object Scale Y
-* Num  scaleZ          | Object Scale Z
-* Dyna pivotX          | Registration point for sprites, string, left, center, right or number
-* Dyna pivotY          | Registration point for sprites, string, top, middle, center, bottom or number
-* Dyna pivotZ          | Registration point for sprites, string, center or number
-* Num  width           | Camera width
-* Num  height          | Camera height
-* Num  fov             | Camera field of view in degree
-* Num  perspective     | Camera perspective
-* Bool noSetup         | dont create 3d sprites when the view is created, default is false
-*      clearCss        | clear css3d style sheets
+* Num **x**               | Object Position X
+* Num **y**               | Object Position Y
+* Num **z**               | Object Position Z
+* Func **moveX**           | Move Object on local X axis
+* Func **moveY**           | Move Object on local Y axis
+* Func **moveZ**           | Move Object on local Z axis
+* Func **offsetX**         | Move Object by X offset
+* Func **offsetY**         | Move Object by Y offset
+* Func **offsetZ**         | Move Object by Z offset
+* Func **rotateX**         | Object Rotation X
+* Func **rotateY**         | Object Rotation Y
+* Func **rotateZ**         | Object Rotation Z
+* Func **offsetRotateX**   | Rotate Object by X offset
+* Func **offsetRotateY**   | Rotate Object by Y offset
+* Func **offsetRotateZ**   | Rotate Object by Z offset
+* Func **localRotateX**    | Rotate Object on local X axis
+* Func **localRotateY**    | Rotate Object on local Y axis
+* Func **localRotateZ**    | Rotate Object on local Z axis
+* Num  **scaleX**          | Object Scale X
+* Num  **scaleY**          | Object Scale Y
+* Num  **scaleZ**          | Object Scale Z
+* Dyna **pivotX**          | Registration point for sprites, string, left, center, right or number
+* Dyna **pivotY**          | Registration point for sprites, string, top, middle, center, bottom or number
+* Dyna **pivotZ**          | Registration point for sprites, string, center or number
+* Num  **width**           | Camera width
+* Num  **height**          | Camera height
+* Num  **fov**             | Camera field of view in degree
+* Num  **perspective**     | Camera perspective
+* Bool **noSetup**         | dont create 3d sprites when the view is created, default is false
+*      **clearCss**        | clear css3d style sheets
 
 Examples:
 
-  // create cameras
-  var cams = $(".camera").world ();
-  var cams = $(".camera").world( {width:320, height:240, fov:70, x:0,y:0,z:-250, rotateX:25} );
+// create cameras
 
-  // create sprites in camera
-  cams.world ( "addElements", $(".sprite") );
+var cams = $(".camera").world ();
+var cams = $(".camera").world( {width:320, height:240, fov:70, x:0,y:0,z:-250, rotateX:25} );
 
-  // Get transform 
-  var position = $(".sprite1").world( "get", {x:0,y:0,z:0} );
+// create sprites in camera
+cams.world ( "addElements", $(".sprite") );
 
-  // transform sprites
-  $(".sprite1").world( "set", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:1,scaleY:1,scaleZ:1 } );
+// Get transform 
+var position = $(".sprite1").world( "get", {x:0,y:0,z:0} );
+
+// transform sprites
+$(".sprite1").world( "set", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:1,scaleY:1,scaleZ:1 } );
 
 		
-	// Modify transform of sprites or the view:
-	$(elements).world( "set", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:1,scaleY:1,scaleZ:1} );	  
-	$(elements).world( "x", val); // set x position on all elements
-	$(elements).world( "rotateX", val); // set x rotation in degree on all elements
-	$(elements).world( "scaleX", val); // set x scale on all elements (0-1)
+// Modify transform of sprites or the view:
+$(elements).world( "set", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:1,scaleY:1,scaleZ:1} );	  
+$(elements).world( "x", val); // set x position on all elements
+$(elements).world( "rotateX", val); // set x rotation in degree on all elements
+$(elements).world( "scaleX", val); // set x scale on all elements (0-1)
 	
-	// Get properties:
-        value = $(elements).world( "x" ); // get x position of first Element
-	value = $(elements).world( "rotateX" ); // get x rotation in degree of first Element
-	value = $(elements).world( "scaleZ" ); // get z scale of first Element (0-1)
-	properties = $(elements).world( "get", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:0,scaleY:0,scaleZ:0} ) // get properties of first Element
+// Get properties:
+value = $(elements).world( "x" ); // get x position of first Element
+value = $(elements).world( "rotateX" ); // get x rotation in degree of first Element
+value = $(elements).world( "scaleZ" ); // get z scale of first Element (0-1)
+properties = $(elements).world( "get", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:0,scaleY:0,scaleZ:0} ) // get properties of first Element
 	
-	$(elements).world( "move", {x:0,y:0,z:1}, 25 ); // move on axis
-	$(elements).world( "moveX", 3 ); // move on local x axis
-	$(elements).world( "moveY", 5 ); // move on local y axis
-	$(elements).world( "moveZ", 7 ); // move on local z axis
+$(elements).world( "move", {x:0,y:0,z:1}, 25 ); // move on axis
+$(elements).world( "moveX", 3 ); // move on local x axis
+$(elements).world( "moveY", 5 ); // move on local y axis
+$(elements).world( "moveZ", 7 ); // move on local z axis
 	
-	$(elements).world( "rotate", {x:0,y:1,z:0}, 90 );  // rotate on axis
-	$(elements).world( "localRotateX", 90 ); // rotate on local x axis
-	$(elements).world( "localRotateY", 30 ); // rotate on local y axis
-	$(elements).world( "localRotateZ", 45 ); // rotate on local z axis
+$(elements).world( "rotate", {x:0,y:1,z:0}, 90 );  // rotate on axis
+$(elements).world( "localRotateX", 90 ); // rotate on local x axis
+$(elements).world( "localRotateY", 30 ); // rotate on local y axis
+$(elements).world( "localRotateZ", 45 ); // rotate on local z axis
 	
-	// special methods
-	$(elements).world("update"); // Redraw
-	$(elements).world("updateSize"); // Update after size changed
-	$(elements).world("reset"); // Reset transform
-	$(elements).world("doubleSided", false); // hide backfacing sprites
-	$(elements).world("matrixTransition", "1s ease-in"); // set css transitions
-	$(elements).world("css", "transition", "opacity 2s ease-in"); // set css property with prefixed name
+// special methods
+$(elements).world("update"); // Redraw
+$(elements).world("updateSize"); // Update after size changed
+$(elements).world("reset"); // Reset transform
+$(elements).world("doubleSided", false); // hide backfacing sprites
+$(elements).world("matrixTransition", "1s ease-in"); // set css transitions
+$(elements).world("css", "transition", "opacity 2s ease-in"); // set css property with prefixed name
 
 
 Supported Browser's
