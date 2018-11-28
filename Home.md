@@ -3,6 +3,9 @@ It is a fast and lightweight 3D-sprite engine based on HTML5 and CSS-3D transfor
 Set camera position and rotation, move and rotate about local axis, and set the field of view. 
 Html elements can be positioned, rotated, and scaled in 3d
 
+Demo: [3key.github.io/jworld/](http://3key.github.io/jworld/)
+
+
 Modes for world function
 
 * add                | Add a div to the view
