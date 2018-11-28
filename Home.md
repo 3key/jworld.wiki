@@ -75,22 +75,28 @@ Examples for jworld.js
 `var cams = $(".camera").world();`
 
 // or with setup variables
+
 `var cams = $(".camera").world( {width:320, height:240, fov:70, x:0,y:0,z:-250, rotateX:25} );`
 
 // change camera/view properties
+
 `$(".camera").world( { width:1920, height:1080, fov:57, z:-750, rotateX:12.5 } );`
 
 // create sprites in camera
+
 `cams.world ( "addElements", $(".sprite") );`
 
 // Get transform 
+
 `var position = $(".sprite1").world( "get", {x:0,y:0,z:0} );`
 
 // transform sprites
+
 `$(".sprite1").world( "set", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:1,scaleY:1,scaleZ:1 } );`
 
 		
 // Modify transform of sprites or the view:
+
 `$(elements).world( "set", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:1,scaleY:1,scaleZ:1} );`	
   
 `$(elements).world( "x", val); // set x position on all elements`
