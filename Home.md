@@ -71,51 +71,76 @@ Examples for jworld.js
 
 
 // create camera(s) and also setup child nodes in the view as 3d sprites
-var cams = $(".camera").world();
+
+`var cams = $(".camera").world();`
 
 // or with setup variables
-var cams = $(".camera").world( {width:320, height:240, fov:70, x:0,y:0,z:-250, rotateX:25} );
+`var cams = $(".camera").world( {width:320, height:240, fov:70, x:0,y:0,z:-250, rotateX:25} );`
 
 // change camera/view properties
-$(".camera").world( { width:1920, height:1080, fov:57, z:-750, rotateX:12.5 } );
+`$(".camera").world( { width:1920, height:1080, fov:57, z:-750, rotateX:12.5 } );`
 
 // create sprites in camera
-cams.world ( "addElements", $(".sprite") );
+`cams.world ( "addElements", $(".sprite") );`
 
 // Get transform 
-var position = $(".sprite1").world( "get", {x:0,y:0,z:0} );
+`var position = $(".sprite1").world( "get", {x:0,y:0,z:0} );`
 
 // transform sprites
-$(".sprite1").world( "set", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:1,scaleY:1,scaleZ:1 } );
+`$(".sprite1").world( "set", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:1,scaleY:1,scaleZ:1 } );`
 
 		
 // Modify transform of sprites or the view:
-$(elements).world( "set", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:1,scaleY:1,scaleZ:1} );	  
-$(elements).world( "x", val); // set x position on all elements
-$(elements).world( "rotateX", val); // set x rotation in degree on all elements
-$(elements).world( "scaleX", val); // set x scale on all elements (0-1)
+`$(elements).world( "set", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:1,scaleY:1,scaleZ:1} );`	
+  
+`$(elements).world( "x", val); // set x position on all elements`
+
+`$(elements).world( "rotateX", val); // set x rotation in degree on all elements`
+
+`$(elements).world( "scaleX", val); // set x scale on all elements (0-1)`
+
 	
 // Get properties:
+
 value = $(elements).world( "x" ); // get x position of first Element
+
 value = $(elements).world( "rotateX" ); // get x rotation in degree of first Element
+
 value = $(elements).world( "scaleZ" ); // get z scale of first Element (0-1)
-properties = $(elements).world( "get", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:0,scaleY:0,scaleZ:0} ) // get properties of first Element
+
+properties = $(elements).world( "get", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:0,scaleY:0,scaleZ:0} ) 
+
+// get properties of first Element
+
 $(elements).world( "move", {x:0,y:0,z:1}, 25 ); // move on axis
+
 $(elements).world( "moveX", 3 ); // move on local x axis
+
 $(elements).world( "moveY", 5 ); // move on local y axis
+
 $(elements).world( "moveZ", 7 ); // move on local z axis
 	
+
 $(elements).world( "rotate", {x:0,y:1,z:0}, 90 );  // rotate on axis
+
 $(elements).world( "localRotateX", 90 ); // rotate on local x axis
+
 $(elements).world( "localRotateY", 30 ); // rotate on local y axis
+
 $(elements).world( "localRotateZ", 45 ); // rotate on local z axis
 	
 // special methods
+
 $(elements).world("update"); // Redraw
+
 $(elements).world("updateSize"); // Update after size changed
+
 $(elements).world("reset"); // Reset transform
+
 $(elements).world("doubleSided", false); // hide backfacing sprites
+
 $(elements).world("matrixTransition", "1s ease-in"); // set css transitions
+
 $(elements).world("css", "transition", "opacity 2s ease-in"); // set css property with prefixed name
 
 
