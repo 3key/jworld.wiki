@@ -30,38 +30,36 @@ Modes for world function
 
 Property Table for world function (get/set)
 
-* Num  | x               | Object Position
-*      | y               | 
-*      | z               | 
-* Func | moveX           | Move Object on local axis
-*      | moveY           | 
-*      | moveZ           | 
-* Func | offsetX         | Move Object by offset
-*      | offsetY         | 
-*      | offsetZ         | 
-* Func | rotateX         | Object Rotation
-*      | rotateY         | 
-*      | rotateZ         | 
-* Func | offsetRotateX   | Rotate Object by offset
-*      | offsetRotateY   | 
-*      | offsetRotateZ   | 
-* Func | localRotateX    | Rotate Object on local axis
-*      | localRotateY    | 
-*      | localRotateZ    | 
-* Num  | scaleX          | Object Scale
-*      | scaleY          | 
-*      | scaleZ          |
-* Dyna | pivotX          | Registration point for sprites, string, left, center, right or number
-*      | pivotY          | Registration point for sprites, string, top, middle, center, bottom or number
-*      | pivotZ          | Registration point for sprites, string, center or number
-* Num  | width           | Camera width
-* Num  | height          | Camera height
-* Num  | fov             | Camera field of view in degree
-* Num  | perspective     | Camera perspective
-* Bool | noSetup         | dont create 3d sprites when the view is created, default is false
-*      | clearCss        | clear css3d style sheets
-
-**
+* Num x               | Object Position
+*     y               | 
+*     z               | 
+* Func moveX           | Move Object on local axis
+*      moveY           | 
+*      moveZ           | 
+* Func offsetX         | Move Object by offset
+*      offsetY         | 
+*      offsetZ         | 
+* Func rotateX         | Object Rotation
+*      rotateY         | 
+*      rotateZ         | 
+* Func offsetRotateX   | Rotate Object by offset
+*      offsetRotateY   | 
+*      offsetRotateZ   | 
+* Func localRotateX    | Rotate Object on local axis
+*      localRotateY    | 
+*      localRotateZ    | 
+* Num  scaleX          | Object Scale
+*      scaleY          | 
+*      scaleZ          |
+* Dyna pivotX          | Registration point for sprites, string, left, center, right or number
+*      pivotY          | Registration point for sprites, string, top, middle, center, bottom or number
+*      pivotZ          | Registration point for sprites, string, center or number
+* Num  width           | Camera width
+* Num  height          | Camera height
+* Num  fov             | Camera field of view in degree
+* Num  perspective     | Camera perspective
+* Bool noSetup         | dont create 3d sprites when the view is created, default is false
+*      clearCss        | clear css3d style sheets
 
 Examples:
 
