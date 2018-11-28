@@ -60,7 +60,7 @@ Property Table for world function (get/set)
 * Bool **clearCss**        | clear css3d style sheets
 
 Examples for jworld.js
-
+ 
 `<div class="camera" data-fov="45" data-z="-100">`
 
 `   <div class="sprite sprite-1" data-x="-200" data-rotate-y="-25">A Sprite</div>`
@@ -69,52 +69,52 @@ Examples for jworld.js
 
 `</div>`
 
-
+ 
 // create camera(s) and also setup child nodes in the view as 3d sprites
 
 `var cams = $(".camera").world();`
-
+ 
 
 // or with setup variables
 
 `var cams = $(".camera").world( {width:320, height:240, fov:70, x:0,y:0,z:-250, rotateX:25} );`
 
-
+ 
 
 // change camera/view properties
 
 `$(".camera").world( { width:1920, height:1080, fov:57, z:-750, rotateX:12.5 } );`
 
-
+ 
 // add one sprite to a view
 
 `cams.world ( "add", $(".sprite") );`
-
+ 
 
 // add a list of sprites to a view
 
 `cams.world ( "addElements", $(".sprite") );`
 
-
+ 
 
 // remove a list of sprites from a view
 
 `cams.world ( "removeElements", $(".sprite") );`
 
+ 
 
-
-// Get transform 
+// get transform 
 
 `var position = $(".sprite1").world( "get", {x:0,y:0,z:0} );`
-
+ 
 
 // transform sprites
 
 `$(".sprite1").world( "set", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:1,scaleY:1,scaleZ:1 } );`
 
-
+ 
 		
-// Modify transform of sprites or the view:
+// modify transform of sprites or the view:
 
 `$(elements).world( "set", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:1,scaleY:1,scaleZ:1} );`	
   
@@ -124,9 +124,9 @@ Examples for jworld.js
 
 `$(elements).world( "scaleX", val); // set x scale on all elements (0-1)`
 
-
+ 
 	
-// Get properties of first element:
+// get properties of first element:
 
 `value = $(elements).world( "x" ); // get x position of first Element`
 
@@ -135,9 +135,9 @@ Examples for jworld.js
 `value = $(elements).world( "scaleZ" ); // get z scale of first Element (0-1)`
 
 `properties = $(elements).world( "get", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:0,scaleY:0,scaleZ:0} ) `
+ 
 
-
-// Set properties:
+// set properties:
 
 `$(elements).world( "move", {x:0,y:0,z:1}, 25 ); // move on axis`
 
@@ -155,7 +155,7 @@ Examples for jworld.js
 
 `$(elements).world( "localRotateZ", 45 ); // rotate on local z axis`
 	
-
+ 
 
 // special methods
 
