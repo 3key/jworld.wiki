@@ -60,8 +60,7 @@ Property Table for world function (get/set)
 * Bool **clearCss**        | clear css3d style sheets
 
 Examples for jworld.js
-`
-<div class="camera" data-fov="45" data-z="-100">
+`<div class="camera" data-fov="45" data-z="-100">`
    <div class="sprite sprite-1" data-x="-200" data-rotate-y="-25">A Sprite</div>
    <div class="sprite sprite-2" data-x="200" data-rotate-y="25">A Sprite</div>
 </div>
@@ -113,7 +112,7 @@ $(elements).world("reset"); // Reset transform
 $(elements).world("doubleSided", false); // hide backfacing sprites
 $(elements).world("matrixTransition", "1s ease-in"); // set css transitions
 $(elements).world("css", "transition", "opacity 2s ease-in"); // set css property with prefixed name
-`
+
 
 Supported Browser's
 
