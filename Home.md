@@ -57,14 +57,23 @@ Property Table for world function (get/set)
 * Num  **fov**             | Camera field of view in degree
 * Num  **perspective**     | Camera perspective
 * Bool **noSetup**         | dont create 3d sprites when the view is created, default is false
-*      **clearCss**        | clear css3d style sheets
+* Bool **clearCss**        | clear css3d style sheets
 
-Examples:
+Examples for jworld.js
 
-// create cameras
+<div class="camera" data-fov="45" data-z="-100">
+   <div class="sprite sprite-1" data-x="-200" data-rotate-y="-25">A Sprite</div>
+   <div class="sprite sprite-2" data-x="200" data-rotate-y="25">A Sprite</div>
+</div>
 
-var cams = $(".camera").world ();
+// create camera(s) and also setup child nodes in the view as 3d sprites
+var cams = $(".camera").world();
+
+// or with setup variables
 var cams = $(".camera").world( {width:320, height:240, fov:70, x:0,y:0,z:-250, rotateX:25} );
+
+// change camera/view properties
+$(".camera").world( { width:1920, height:1080, fov:57, z:-750, rotateX:12.5 } );
 
 // create sprites in camera
 cams.world ( "addElements", $(".sprite") );
@@ -87,7 +96,6 @@ value = $(elements).world( "x" ); // get x position of first Element
 value = $(elements).world( "rotateX" ); // get x rotation in degree of first Element
 value = $(elements).world( "scaleZ" ); // get z scale of first Element (0-1)
 properties = $(elements).world( "get", {x:0,y:0,z:0, rotateX:0,rotateY:0,rotateZ:0, scaleX:0,scaleY:0,scaleZ:0} ) // get properties of first Element
-	
 $(elements).world( "move", {x:0,y:0,z:1}, 25 ); // move on axis
 $(elements).world( "moveX", 3 ); // move on local x axis
 $(elements).world( "moveY", 5 ); // move on local y axis
