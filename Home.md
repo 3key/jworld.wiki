@@ -1,13 +1,9 @@
 Welcome to the jworld wiki!
 
-**
-
 JWorld  makes it easy to create camera animations in the browser without any plugins. 
 It is a fast and lightweight 3D-sprite engine based on HTML5 and CSS-3D transforms
 Set camera position and rotation, move and rotate about local axis, and set the field of view
 Html elements can be positioned, rotated, and scaled in 3d
-
-**
 
 Modes for world function
 
@@ -31,8 +27,6 @@ Modes for world function
 * support            | Boolean indicates if css 3d transform is available
 * update             | Redraw the item or view
 * updateSize         | Update the view size
-
-**
 
 Property Table for world function (get/set)
 
