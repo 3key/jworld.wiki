@@ -30,30 +30,30 @@ Modes for world function
 
 Property Table for world function (get/set)
 
-* Num x               | Object Position
-*     y               | 
-*     z               | 
-* Func moveX           | Move Object on local axis
-*      moveY           | 
-*      moveZ           | 
-* Func offsetX         | Move Object by offset
-*      offsetY         | 
-*      offsetZ         | 
-* Func rotateX         | Object Rotation
-*      rotateY         | 
-*      rotateZ         | 
-* Func offsetRotateX   | Rotate Object by offset
-*      offsetRotateY   | 
-*      offsetRotateZ   | 
-* Func localRotateX    | Rotate Object on local axis
-*      localRotateY    | 
-*      localRotateZ    | 
-* Num  scaleX          | Object Scale
-*      scaleY          | 
-*      scaleZ          |
+* Num x               | Object Position X
+* Num y               | Object Position Y
+* Num z               | Object Position Z
+* Func moveX           | Move Object on local X axis
+* Func moveY           | Move Object on local Y axis
+* Func moveZ           | Move Object on local Z axis
+* Func offsetX         | Move Object by X offset
+* Func offsetY         | Move Object by Y offset
+* Func offsetZ         | Move Object by Z offset
+* Func rotateX         | Object Rotation X
+* Func rotateY         | Object Rotation Y
+* Func rotateZ         | Object Rotation Z
+* Func offsetRotateX   | Rotate Object by X offset
+* Func offsetRotateY   | Rotate Object by Y offset
+* Func offsetRotateZ   | Rotate Object by Z offset
+* Func localRotateX    | Rotate Object on local X axis
+* Func localRotateY    | Rotate Object on local Y axis
+* Func localRotateZ    | Rotate Object on local Z axis
+* Num  scaleX          | Object Scale X
+* Num  scaleY          | Object Scale Y
+* Num  scaleZ          | Object Scale Z
 * Dyna pivotX          | Registration point for sprites, string, left, center, right or number
-*      pivotY          | Registration point for sprites, string, top, middle, center, bottom or number
-*      pivotZ          | Registration point for sprites, string, center or number
+* Dyna pivotY          | Registration point for sprites, string, top, middle, center, bottom or number
+* Dyna pivotZ          | Registration point for sprites, string, center or number
 * Num  width           | Camera width
 * Num  height          | Camera height
 * Num  fov             | Camera field of view in degree
